@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="profile.jpg" width="200" style="border-radius:50%" alt="Phillip Wilkins">
+</div>
+
 # Phillip Wilkins
 
 **AI Solutions Engineer | GenAI, RAG & AI Agents on Azure | 15+ years shipping enterprise software**
