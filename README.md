@@ -4,9 +4,9 @@
 
 # Phillip Wilkins
 
-**AI Solutions Engineer | GenAI, RAG & AI Agents on Azure | 15+ years shipping enterprise software**
+**AI Solutions Engineer | GenAI, RAG, Data Platforms & Full-Stack AI Products**
 
-Louisville, KY · [phillipwilkins.azurewebsites.net](https://phillipwilkins.azurewebsites.net) · [LinkedIn](https://www.linkedin.com/in/phillipwilkins/) · pwilki01@gmail.com
+Louisville, KY · Wilkins Applied Intelligence, LLC · [wilkinsai.net](https://wilkinsai.net) · [LinkedIn](https://www.linkedin.com/in/phillipwilkins/) · pwilki01@gmail.com
 
 ---
 
@@ -20,7 +20,7 @@ I build production AI systems for Microsoft and enterprise customers — RAG app
 
 ## Toolbox
 
-`Azure OpenAI` `Azure AI Foundry` `Azure AI Search` `Semantic Kernel` `LangChain` `RAG` `AI agents` `Python` `FastAPI` `TypeScript` `React / Next.js` `PostgreSQL` `Docker` `Kubernetes` `Azure Synapse` `Databricks / Spark` `Power BI` `Microsoft Graph`
+`Azure OpenAI` `Azure AI Foundry` `Azure AI Search` `Semantic Kernel` `Microsoft Agent Framework` `LangChain` `RAG` `Weaviate` `AI agents` `Python` `FastAPI` `TypeScript` `React / Next.js` `PostgreSQL` `Docker` `Kubernetes` `Azure Synapse` `Databricks / Spark` `Power BI` `Microsoft Graph` `Ollama` `LiteLLM`
 
 **Certified:** Azure AI Engineer (AI-102) · Azure Data Scientist (DP-100) · Azure Data Engineer (DP-203)
 
@@ -29,3 +29,4 @@ I build production AI systems for Microsoft and enterprise customers — RAG app
 Most of my recent production work lives in private/client repos, so the pinned projects are a small sample. Happy to walk through architecture and code from any of the highlights above in an interview setting — or try the Setup Expert live via the link above.
 
 📫 Best way to reach me: [pwilki01@gmail.com](mailto:pwilki01@gmail.com)
+
